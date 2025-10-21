@@ -4,13 +4,13 @@
 
 ---
 
-## 🚀 Overview
+##  Overview
 
 Traditional face recognition models often operate as black boxes. FaceXplain breaks that mold by integrating **LIME**, allowing users to visualize which facial regions influenced each prediction. Whether you're building secure access systems or exploring ethical AI, this repo offers both performance and clarity.
 
 ---
 
-## 🧰 Tech Stack
+##  Tech Stack
 
 | Component        | Technology Used                    |
 |------------------|------------------------------------|
@@ -23,7 +23,7 @@ Traditional face recognition models often operate as black boxes. FaceXplain bre
 
 ---
 
-## ✨ Features
+##  Features
 
 - 🎯 High-accuracy face recognition using deep learning
 - 🧠 LIME-based visual explanations for model predictions
